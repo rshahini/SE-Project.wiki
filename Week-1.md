@@ -1,0 +1,1 @@
+During the first week we introduced to each other and discussed about our group name and for the project ideas.We had a few ideas but we decided to go with "Gas Stations Management System".
